@@ -1,5 +1,5 @@
 {
-  "originHash" : "fc60be588016fcc7bfffd05c8c68a32257df5c2bbdfcbbe9d882ec773ec167c1",
+  "originHash" : "085fa9fb36db17e3888927035f1227353c7f9cc740b8c22d8573b1586802e420",
   "pins" : [
     {
       "identity" : "errorkit",
@@ -25,7 +25,7 @@
       "location" : "https://github.com/FlineDev/HandySwiftUI.git",
       "state" : {
         "branch" : "main",
-        "revision" : "71ae7d0c77ec142315698f2cc3cbb6ebf135981f"
+        "revision" : "8a1607973ee361655e102e79e1d95bc0b2cafda4"
       }
     },
     {
@@ -34,7 +34,7 @@
       "location" : "https://github.com/FlineDev/LinksKit.git",
       "state" : {
         "branch" : "main",
-        "revision" : "1f25c76ffc0dcc365135f12df7413b155a41d515"
+        "revision" : "54f6845614a5d3b5f88b7e7e5b172e9c9e6f0ea3"
       }
     },
     {
