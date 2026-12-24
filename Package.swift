@@ -7,7 +7,7 @@ let package = Package(
    products: [.library(name: "FlineDevKit", targets: ["FlineDevKit"])],
    dependencies: [
       // Apple
-      .package(url: "https://github.com/apple/swift-collections.git", from: "1.3.0"),
+      .package(url: "https://github.com/apple/swift-collections.git", from: "1.7.8"),
 
       // FlineDev
       .package(url: "https://github.com/FlineDev/ErrorKit.git", branch: "main"),
@@ -19,7 +19,7 @@ let package = Package(
 
       // 3rd-Party
       .package(url: "https://github.com/pointfreeco/swift-identified-collections.git", from: "1.1.1"),
-      .package(url: "https://github.com/TelemetryDeck/SwiftSDK.git", from: "2.11.0"),
+      .package(url: "https://github.com/TelemetryDeck/SwiftSDK.git", from: "2.14.3"),
    ],
    targets: [
       .target(
